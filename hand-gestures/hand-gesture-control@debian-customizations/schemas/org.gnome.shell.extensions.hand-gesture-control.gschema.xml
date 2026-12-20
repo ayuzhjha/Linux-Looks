@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.hand-gesture-control"
+          path="/org/gnome/shell/extensions/hand-gesture-control/">
+
+    <key name="enabled" type="b">
+      <default>false</default>
+      <summary>Enable hand gesture control</summary>
+      <description>Starts webcam capture locally and enables gesture input handling.</description>
+    </key>
+
+    <key name="auto-start-service" type="b">
+      <default>true</default>
+      <summary>Start Python service automatically</summary>
+      <description>Automatically launches and stops the local Python vision daemon when toggled.</description>
+    </key>
+
+    <key name="python-executable" type="s">
+      <default>""</default>
+      <summary>Custom Python executable path</summary>
+      <description>Optional path to a virtualenv python binary containing OpenCV and MediaPipe. Empty auto-detects .venv.</description>
+    </key>
+
+    <key name="camera-index" type="i">
+      <default>0</default>
+      <range min="0" max="15"/>
+      <summary>Camera device index</summary>
+    </key>
+
+    <key name="mirror-camera" type="b">
+      <default>true</default>
+      <summary>Mirror camera horizontally</summary>
+    </key>
+
+    <key name="dominant-hand" type="s">
+      <default>"any"</default>
+      <summary>Preferred hand</summary>
+      <description>One of: any, right, left.</description>
+    </key>
+
+    <key name="sensitivity" type="d">
+      <default>1.0</default>
+      <range min="0.3" max="2.5"/>
+      <summary>Gesture movement sensitivity</summary>
+    </key>
+
+    <key name="cursor-speed" type="d">
+      <default>1.35</default>
+      <range min="0.4" max="3.0"/>
+      <summary>Cursor speed multiplier</summary>
+    </key>
+
+    <key name="smoothing-alpha" type="d">
+      <default>0.28</default>
+      <range min="0.05" max="0.9"/>
+      <summary>EMA smoothing factor for cursor motion</summary>
+    </key>
+
+    <key name="dead-zone" type="d">
+      <default>0.008</default>
+      <range min="0.0" max="0.05"/>
+      <summary>Normalized dead zone radius</summary>
+    </key>
+
+    <key name="activation-delay-ms" type="i">
+      <default>140</default>
+      <range min="0" max="600"/>
+      <summary>Pose hold delay before switching mode (ms)</summary>
+    </key>
+
+    <key name="gesture-cooldown-ms" type="i">
+      <default>650</default>
+      <range min="150" max="2000"/>
+      <summary>Cooldown between discrete gesture triggers (ms)</summary>
+    </key>
+
+    <key name="require-neutral-pose" type="b">
+      <default>true</default>
+      <summary>Require neutral pose between major mode switches</summary>
+    </key>
+
+    <key name="confidence-threshold" type="d">
+      <default>0.70</default>
+      <range min="0.3" max="0.98"/>
+      <summary>Minimum MediaPipe hand detection/tracking confidence</summary>
+    </key>
+
+    <key name="glow-intensity" type="d">
+      <default>0.85</default>
+      <range min="0.0" max="1.0"/>
+      <summary>Screen corner edge glow intensity</summary>
+    </key>
+
+    <key name="animation-duration-ms" type="i">
+      <default>240</default>
+      <range min="80" max="700"/>
+      <summary>UI fade and glow animation duration (ms)</summary>
+    </key>
+
+    <key name="show-cursor-trail" type="b">
+      <default>false</default>
+      <summary>Show subtle fading cursor tracking trail</summary>
+    </key>
+
+    <key name="show-status-pill" type="b">
+      <default>true</default>
+      <summary>Show small active mode status pill</summary>
+    </key>
+
+    <key name="show-privacy-indicator" type="b">
+      <default>true</default>
+      <summary>Show top-bar camera privacy indicator</summary>
+    </key>
+
+    <!-- Per-gesture enable toggles -->
+    <key name="enable-cursor" type="b"><default>true</default><summary>Enable cursor control</summary></key>
+    <key name="enable-click" type="b"><default>true</default><summary>Enable left click</summary></key>
+    <key name="enable-drag" type="b"><default>true</default><summary>Enable click and drag</summary></key>
+    <key name="enable-desktop-nav" type="b"><default>true</default><summary>Enable fist desktop/cube navigation</summary></key>
+    <key name="enable-volume" type="b"><default>true</default><summary>Enable open-palm vertical volume control</summary></key>
+    <key name="enable-brightness" type="b"><default>true</default><summary>Enable open-palm horizontal brightness control</summary></key>
+    <key name="enable-scroll" type="b"><default>true</default><summary>Enable index-finger scrolling</summary></key>
+    <key name="enable-zoom" type="b"><default>true</default><summary>Enable thumb-index zoom control</summary></key>
+    <key name="enable-window-switch" type="b"><default>true</default><summary>Enable V-gesture window switching</summary></key>
+    <key name="enable-workspace-swipe" type="b"><default>true</default><summary>Enable left/right swipe workspace navigation</summary></key>
+    <key name="enable-overview" type="b"><default>true</default><summary>Enable three-finger overview toggle</summary></key>
+    <key name="enable-thumbs-up" type="b"><default>true</default><summary>Enable thumbs-up quick action</summary></key>
+    <key name="enable-two-hand" type="b"><default>true</default><summary>Enable two-hand zoom/overview scaling</summary></key>
+
+    <!-- Configurable mappings -->
+    <key name="thumbs-up-action" type="s">
+      <default>"toggle-dnd"</default>
+      <summary>Action mapped to thumbs up gesture</summary>
+      <description>One of: toggle-dnd, screenshot, lock-screen, toggle-overview, open-terminal, custom.</description>
+    </key>
+
+    <key name="thumbs-up-custom-command" type="s">
+      <default>""</default>
+      <summary>Custom shell command for thumbs up gesture</summary>
+    </key>
+
+    <key name="two-hand-mode" type="s">
+      <default>"zoom"</default>
+      <summary>Two-hand scaling mode</summary>
+      <description>One of: zoom, overview.</description>
+    </key>
+
+    <key name="prefer-desktop-cube" type="b">
+      <default>true</default>
+      <summary>Integrate with Desktop Cube when available</summary>
+    </key>
+
+    <key name="invert-scroll" type="b">
+      <default>false</default>
+      <summary>Invert scroll direction</summary>
+    </key>
+
+  </schema>
+</schemalist>
