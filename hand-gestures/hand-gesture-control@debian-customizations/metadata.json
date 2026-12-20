@@ -1,0 +1,13 @@
+{
+  "uuid": "hand-gesture-control@debian-customizations",
+  "name": "Hand Gesture Control",
+  "description": "Real-time webcam hand gesture control with cyan/violet liquid-glass corner edge glow, Wayland-native virtual pointer/keyboard input, and Desktop Cube integration. Runs OpenCV + MediaPipe in a separate Python service over a local Unix socket.",
+  "shell-version": [
+    "47",
+    "48",
+    "49"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.hand-gesture-control",
+  "version": 1,
+  "url": "https://github.com/debian-customizations/hand-gesture-control"
+}
