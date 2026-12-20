@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 64" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#7c2d12" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#181224" stop-opacity="0.44"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.5" r="0.48">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.56"/>
+      <stop offset="60%" stop-color="#f97316" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.80"/>
+      <stop offset="42%" stop-color="#fdba74" stop-opacity="0.42"/>
+      <stop offset="80%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.48"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="208.5" height="62.5" rx="31.25" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="208.5" height="62.5" rx="31.25" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="208.5" height="62.5" rx="31.25" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+</svg>

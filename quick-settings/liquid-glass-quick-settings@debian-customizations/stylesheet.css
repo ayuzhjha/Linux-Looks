@@ -1,0 +1,459 @@
+/* ==========================================================================
+   Liquid Glass Quick Settings — Debian 13 (GNOME Shell 48)
+   Designed to sit cleanly on top of an existing Liquid Glass blur extension.
+   Only GNOME Shell St-compatible CSS properties are used.
+   ========================================================================== */
+
+.lgqs-menu-actor {
+    background-color: transparent;
+}
+
+.lgqs-menu-content {
+    min-width: 444px;
+    max-width: 468px;
+    padding: 18px 18px 12px 18px;
+    border-radius: 30px;
+    background-color: rgba(16, 12, 34, 0.28);
+    border: 1.5px solid rgba(218, 204, 255, 0.38);
+    box-shadow:
+        0 18px 44px rgba(4, 2, 14, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.36),
+        inset 0 0 24px rgba(168, 85, 247, 0.14);
+}
+
+.lgqs-root {
+    spacing: 12px;
+    color: #f8fafc;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+
+.lgqs-header {
+    padding: 2px 4px 6px 6px;
+    spacing: 10px;
+}
+
+.lgqs-brand {
+    spacing: 12px;
+}
+
+.lgqs-debian-logo {
+    icon-size: 38px;
+}
+
+.lgqs-brand-text {
+    spacing: 1px;
+}
+
+.lgqs-brand-title {
+    font-size: 16pt;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.lgqs-brand-subtitle {
+    font-size: 9.5pt;
+    font-weight: 500;
+    color: rgba(226, 232, 240, 0.78);
+}
+
+.lgqs-header-actions {
+    spacing: 8px;
+}
+
+.lgqs-circle-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(226, 214, 255, 0.34);
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    transition-duration: 140ms;
+}
+
+.lgqs-circle-btn:hover {
+    background-color: rgba(216, 180, 254, 0.22);
+    border-color: rgba(243, 232, 255, 0.75);
+    box-shadow:
+        0 0 14px rgba(192, 132, 252, 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.lgqs-circle-btn:active {
+    background-color: rgba(168, 85, 247, 0.32);
+}
+
+.lgqs-avatar-btn {
+    padding: 2px;
+    border-radius: 99px;
+    background-color: rgba(192, 132, 252, 0.24);
+    border: 1.5px solid rgba(233, 213, 255, 0.78);
+    box-shadow: 0 0 14px rgba(192, 132, 252, 0.52);
+    transition-duration: 140ms;
+}
+
+.lgqs-avatar-btn:hover {
+    border-color: #ffffff;
+    box-shadow: 0 0 18px rgba(216, 180, 254, 0.78);
+}
+
+.lgqs-avatar-img {
+    border-radius: 99px;
+    background-color: rgba(30, 27, 75, 0.7);
+}
+
+/* ── Two-column rows & Glass Cards ───────────────────────────────────────── */
+
+.lgqs-grid-row {
+    spacing: 12px;
+}
+
+.lgqs-info-row {
+    padding-bottom: 2px;
+}
+
+.lgqs-card {
+    border-radius: 30px;
+    padding: 0;
+    min-height: 62px;
+    background-color: transparent;
+    border: none;
+    box-shadow: 0 8px 22px rgba(4, 2, 16, 0.32);
+    transition-duration: 180ms;
+}
+
+.lgqs-card-inner {
+    padding: 0 6px 0 6px;
+}
+
+.lgqs-info-card {
+    min-height: 64px;
+}
+
+.lgqs-toggle-card {
+    min-height: 60px;
+}
+
+.lgqs-card:hover {
+    box-shadow:
+        0 12px 30px rgba(124, 58, 237, 0.34),
+        0 0 18px rgba(192, 132, 252, 0.22);
+}
+
+.lgqs-tile-main-btn {
+    padding: 8px 6px 8px 4px;
+    border-radius: 26px;
+    background-color: transparent;
+    border: none;
+    transition-duration: 140ms;
+}
+
+.lgqs-tile-main-btn:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.lgqs-tile-main-btn:active {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.lgqs-tile-body {
+    spacing: 11px;
+}
+
+.lgqs-tile-text {
+    spacing: 1px;
+}
+
+.lgqs-info-title {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+}
+
+.lgqs-info-subtitle {
+    font-size: 8.8pt;
+    font-weight: 500;
+    color: rgba(241, 245, 249, 0.78);
+}
+
+.lgqs-tile-title {
+    font-size: 10.6pt;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.28);
+}
+
+.lgqs-tile-subtitle {
+    font-size: 8.8pt;
+    font-weight: 500;
+    color: rgba(241, 245, 249, 0.74);
+}
+
+.lgqs-tile-chevron-btn {
+    width: 28px;
+    height: 36px;
+    border-radius: 18px;
+    background-color: transparent;
+    border: none;
+    margin-right: 4px;
+    transition-duration: 140ms;
+}
+
+.lgqs-tile-chevron-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* ── Circular Glowing Icon Wells ─────────────────────────────────────────── */
+
+.lgqs-icon-well {
+    width: 44px;
+    height: 44px;
+    border-radius: 99px;
+    transition-duration: 180ms;
+}
+
+.lgqs-well-neutral {
+    background-color: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(226, 232, 240, 0.26);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+.lgqs-well-green {
+    background-color: rgba(34, 197, 94, 0.34);
+    border: 1px solid rgba(134, 239, 172, 0.68);
+    box-shadow:
+        0 0 16px rgba(74, 222, 128, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.lgqs-well-cyan {
+    background-color: rgba(6, 182, 212, 0.34);
+    border: 1px solid rgba(165, 243, 252, 0.68);
+    box-shadow:
+        0 0 16px rgba(34, 211, 238, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.lgqs-well-flame {
+    background-color: rgba(249, 115, 22, 0.36);
+    border: 1px solid rgba(253, 186, 116, 0.72);
+    box-shadow:
+        0 0 16px rgba(251, 146, 60, 0.48),
+        inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.lgqs-well-blue {
+    background-color: rgba(59, 130, 246, 0.48);
+    border: 1px solid rgba(191, 219, 254, 0.78);
+    box-shadow:
+        0 0 18px rgba(96, 165, 250, 0.58),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.lgqs-well-purple {
+    background-color: rgba(139, 92, 246, 0.48);
+    border: 1px solid rgba(233, 213, 255, 0.78);
+    box-shadow:
+        0 0 18px rgba(192, 132, 252, 0.58),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.lgqs-well-amber {
+    background-color: rgba(245, 158, 11, 0.38);
+    border: 1px solid rgba(254, 240, 138, 0.72);
+    box-shadow:
+        0 0 18px rgba(251, 191, 36, 0.52),
+        inset 0 1px 0 rgba(255, 255, 255, 0.44);
+}
+
+/* ── Thick Liquid Glass Sliders ──────────────────────────────────────────── */
+
+.lgqs-slider-group {
+    spacing: 11px;
+    padding: 2px 0 4px 0;
+}
+
+.lgqs-slider-row {
+    spacing: 10px;
+}
+
+.lgqs-slider-capsule {
+    min-height: 48px;
+    padding: 6px 14px 6px 8px;
+    border-radius: 99px;
+    spacing: 8px;
+    background-color: rgba(20, 16, 40, 0.36);
+    border: 1.25px solid rgba(218, 204, 255, 0.38);
+    box-shadow:
+        0 8px 20px rgba(4, 2, 14, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    transition-duration: 180ms;
+}
+
+.lgqs-slider-capsule:hover {
+    background-color: rgba(32, 24, 58, 0.44);
+    border-color: rgba(235, 224, 255, 0.64);
+    box-shadow:
+        0 10px 26px rgba(12, 6, 34, 0.36),
+        0 0 18px rgba(192, 132, 252, 0.24),
+        inset 0 1px 0 rgba(255, 255, 255, 0.48);
+}
+
+.lgqs-slider-capsule:active {
+    background-color: rgba(42, 30, 74, 0.50);
+    border-color: rgba(255, 255, 255, 0.78);
+    box-shadow:
+        0 12px 30px rgba(12, 6, 34, 0.42),
+        0 0 24px rgba(216, 180, 254, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.62);
+}
+
+.lgqs-slider-icon-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 99px;
+    background-color: transparent;
+    border: none;
+    transition-duration: 140ms;
+}
+
+.lgqs-slider-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.lgqs-slider-track {
+    border-radius: 12px;
+    background-color: rgba(8, 6, 20, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.lgqs-slider-fill {
+    border-radius: 12px;
+}
+
+.lgqs-slider-thumb {
+    border-radius: 99px;
+    transition-duration: 90ms;
+}
+
+.lgqs-slider-thumb-volume {
+    box-shadow:
+        0 0 14px rgba(216, 180, 254, 0.85),
+        0 2px 6px rgba(0, 0, 0, 0.38);
+}
+
+.lgqs-slider-thumb-volume:hover {
+    box-shadow:
+        0 0 20px rgba(216, 180, 254, 0.96),
+        0 0 32px rgba(244, 114, 182, 0.45),
+        0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.lgqs-slider-thumb-brightness {
+    box-shadow:
+        0 0 14px rgba(253, 224, 71, 0.82),
+        0 2px 6px rgba(0, 0, 0, 0.38);
+}
+
+.lgqs-slider-thumb-brightness:hover {
+    box-shadow:
+        0 0 20px rgba(253, 224, 71, 0.96),
+        0 0 32px rgba(251, 146, 60, 0.48),
+        0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.lgqs-slider-thumb:active {
+    box-shadow:
+        0 0 24px rgba(255, 255, 255, 0.98),
+        0 0 36px rgba(216, 180, 254, 0.58),
+        0 2px 10px rgba(0, 0, 0, 0.46);
+}
+
+.lgqs-slider-action-btn {
+    width: 46px;
+    height: 46px;
+}
+
+/* ── Expandable Inline Drawers (Power / Wi-Fi / Bluetooth / Keyboard) ────── */
+
+.lgqs-drawer {
+    padding: 8px;
+    spacing: 4px;
+    border-radius: 22px;
+    background-color: rgba(15, 11, 32, 0.54);
+    border: 1px solid rgba(216, 180, 254, 0.28);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.lgqs-drawer-row {
+    padding: 8px 12px;
+    border-radius: 14px;
+    background-color: transparent;
+    border: none;
+    transition-duration: 120ms;
+}
+
+.lgqs-drawer-row:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.lgqs-drawer-row.active {
+    background-color: rgba(139, 92, 246, 0.26);
+    border: 1px solid rgba(196, 181, 253, 0.42);
+}
+
+.lgqs-drawer-row-inner {
+    spacing: 10px;
+}
+
+.lgqs-drawer-row-title {
+    font-size: 9.8pt;
+    font-weight: 500;
+    color: #f1f5f9;
+}
+
+.lgqs-drawer-row-title.active {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.lgqs-drawer-row-meta {
+    font-size: 8.6pt;
+    color: rgba(226, 232, 240, 0.65);
+    margin-right: 8px;
+}
+
+.lgqs-drawer-empty {
+    font-size: 9.2pt;
+    color: rgba(226, 232, 240, 0.65);
+    padding: 10px 12px;
+}
+
+/* ── Bottom Pill Handle ──────────────────────────────────────────────────── */
+
+.lgqs-footer {
+    padding-top: 6px;
+    padding-bottom: 2px;
+}
+
+.lgqs-handle-bar {
+    border-radius: 99px;
+    background-color: rgba(233, 213, 255, 0.62);
+    box-shadow: 0 0 10px rgba(192, 132, 252, 0.65);
+    transition-duration: 160ms;
+}
+
+.lgqs-handle-bar:hover {
+    background-color: rgba(250, 245, 255, 0.88);
+    box-shadow: 0 0 16px rgba(216, 180, 254, 0.92);
+}
+
+.lgqs-handle-bar:active {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 0 22px rgba(233, 213, 255, 1.0);
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 28" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sunSky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="35%" stop-color="#fbbf24"/>
+      <stop offset="72%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#92400e" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="sunGloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#451a03" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="pill">
+      <rect x="0" y="0" width="320" height="28" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pill)">
+    <rect x="0" y="0" width="320" height="28" fill="url(#sunSky)"/>
+    <path d="M-10 22 Q45 8 100 18 T215 13 T330 20 L330 30 L-10 30 Z" fill="url(#dune1)"/>
+    <path d="M-10 26 Q65 14 140 23 T275 17 T330 24 L330 30 L-10 30 Z" fill="url(#dune2)"/>
+    <rect x="0" y="0" width="320" height="28" fill="url(#sunGloss)"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "uuid": "liquid-glass-quick-settings@debian-customizations",
+  "name": "Liquid Glass Quick Settings",
+  "description": "Custom Liquid Glass control center layout for Debian 13 GNOME Quick Settings. Designed to pair with an existing Liquid Glass blur extension.",
+  "shell-version": [
+    "47",
+    "48",
+    "49"
+  ],
+  "version": 1,
+  "url": "https://github.com/debian-customizations/liquid-glass-quick-settings"
+}
