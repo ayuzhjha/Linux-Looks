@@ -1,0 +1,6 @@
+# Local computer-vision stack (processed strictly in memory; no frames saved/uploaded).
+# Note: Debian 13 ships Python 3.13. If MediaPipe does not yet publish a cp313 wheel
+# for your platform, create the venv with Python 3.11 or 3.12 (see README.md).
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+numpy>=1.26.0
