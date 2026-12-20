@@ -1,0 +1,12 @@
+{
+  "uuid": "liquid-glass-notification-panel@debian-customizations",
+  "name": "Liquid Glass Notification Panel",
+  "description": "Custom deep navy Liquid Glass notification center with calendar, widgets, animated notifications, and gliding Do Not Disturb toggle for Debian 13 GNOME 48.",
+  "shell-version": [
+    "47",
+    "48",
+    "49"
+  ],
+  "version": 1,
+  "url": "https://github.com/debian-customizations/liquid-glass-notification-panel"
+}
