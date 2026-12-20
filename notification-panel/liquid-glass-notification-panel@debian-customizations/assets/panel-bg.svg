@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1530" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#0f102b" stop-opacity="0.66"/>
+      <stop offset="100%" stop-color="#191030" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="0.06" cy="0.06" r="0.48">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0.38" cy="0.52" r="0.42">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="0.95" cy="0.95" r="0.42">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#a855f7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.88"/>
+      <stop offset="28%" stop-color="#a78bfa" stop-opacity="0.52"/>
+      <stop offset="68%" stop-color="#94a3b8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f5d0fe" stop-opacity="0.72"/>
+    </linearGradient>
+    <clipPath id="panelClip">
+      <rect x="1" y="1" width="878" height="638" rx="34"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panelClip)">
+    <rect x="0" y="0" width="880" height="640" fill="url(#base)"/>
+    <rect x="0" y="0" width="880" height="640" fill="url(#cyanGlow)"/>
+    <rect x="0" y="0" width="880" height="640" fill="url(#violetGlow)"/>
+    <rect x="0" y="0" width="880" height="640" fill="url(#pinkGlow)"/>
+    <path d="M-20 510 Q140 430 290 500 T560 470 L560 660 L-20 660 Z" fill="url(#wave)"/>
+    <path d="M-20 560 Q180 480 340 555 T560 530 L560 660 L-20 660 Z" fill="url(#wave)" opacity="0.65"/>
+  </g>
+  <rect x="1" y="1" width="878" height="638" rx="34" fill="none" stroke="url(#rim)" stroke-width="1.8"/>
+</svg>
